@@ -322,19 +322,20 @@
   - GroupSpeciesBreathTool
   - GroupBreathToolDecapoid # MACRO: Decapoid
 
-- type: roleLoadout
-  id: JobAtmosphericTechnician
-  groups:
-  - GroupTankHarness
-  - AtmosphericTechnicianJumpsuit
-  - AtmosphericTechnicianBackpack
-  - AtmosphericTechnicianOuterClothing
-  - AtmosphericTechnicianShoes
-  - SurvivalExtended
-  - Trinkets
+#Starfall - Removal pf atmos tech
+#- type: roleLoadout
+#  id: JobAtmosphericTechnician
+#  groups:
+#  - GroupTankHarness
+#  - AtmosphericTechnicianJumpsuit
+#  - AtmosphericTechnicianBackpack
+#  - AtmosphericTechnicianOuterClothing
+#  - AtmosphericTechnicianShoes
+#  - SurvivalExtended
+#  - Trinkets
   #- AtmosphericTechnicianJobTrinkets
-  - GroupSpeciesBreathTool
-  - GroupBreathToolDecapoid # MACRO: Decapoid
+#  - GroupSpeciesBreathTool
+#  - GroupBreathToolDecapoid # MACRO: Decapoid
 
 # Science
 - type: roleLoadout

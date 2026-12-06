@@ -80,7 +80,7 @@
   description: department-Engineering-description
   color: "#EFB341"
   roles:
-  - AtmosphericTechnician
+  #Starfall - Atmos tech removal - AtmosphericTechnician
   - ChiefEngineer
   - StationEngineer
   - TechnicalAssistant

@@ -898,6 +898,7 @@
 #  minLimit: 0
 #  loadouts:
 
+#Starfall start - Atmos tech removal so adding atmos tech stuff to engi loadouts
 - type: loadoutGroup
   id: StationEngineerHead
   name: loadout-group-station-engineer-head
@@ -915,6 +916,9 @@
   - StationEngineerJumpsuit
   - StationEngineerJumpskirt
   - StationEngineerHazardsuit
+  - AtmosphericTechnicianBackpack
+  - AtmosphericTechnicianSatchel
+  - AtmosphericTechnicianDuffel
   - SeniorEngineerJumpsuit
   - SeniorEngineerJumpskirt
 
@@ -925,6 +929,9 @@
   - StationEngineerBackpack
   - StationEngineerSatchel
   - StationEngineerDuffel
+  - AtmosphericTechnicianBackpack
+  - AtmosphericTechnicianSatchel
+  - AtmosphericTechnicianDuffel
 
 - type: loadoutGroup
   id: StationEngineerOuterClothing
@@ -933,12 +940,14 @@
   loadouts:
   - StationEngineerOuterVest
   - StationEngineerWintercoat
+  - AtmosphericTechnicianWintercoat #Starfall
 
 - type: loadoutGroup
   id: StationEngineerShoes
   name: loadout-group-station-engineer-shoes
   loadouts:
   - WorkBoots
+  - WhiteShoes #Starfall
   - EngineeringWinterBoots
 
 - type: loadoutGroup
@@ -946,43 +955,48 @@
   name: loadout-group-station-engineer-id
   loadouts:
   - StationEngineerPDA
+  - AtmosphericsTechnicianPDA #Starfall
   - SeniorEngineerPDA
 
+#Starfall end - Atmos tech removal so we add atmos stuff to engi loadouts
+
+#Starfall start - Atmos tech removal
 #- type: loadoutGroup
 #  id: StationEngineerJobTrinkets
 #  name: loadout-group-jobtrinkets
 #  minLimit: 0
 #  loadouts:
 
-- type: loadoutGroup
-  id: AtmosphericTechnicianJumpsuit
-  name: loadout-group-atmospheric-technician-jumpsuit
-  loadouts:
-  - AtmosphericTechnicianJumpsuit
-  - AtmosphericTechnicianJumpskirt
-  - AtmosphericTechnicianJumpsuitCasual
+#- type: loadoutGroup
+#  id: AtmosphericTechnicianJumpsuit
+#  name: loadout-group-atmospheric-technician-jumpsuit
+#  loadouts:
+#  - AtmosphericTechnicianJumpsuit
+#  - AtmosphericTechnicianJumpskirt
+#  - AtmosphericTechnicianJumpsuitCasual
 
-- type: loadoutGroup
-  id: AtmosphericTechnicianOuterClothing
-  name: loadout-group-atmospheric-technician-outerclothing
-  minLimit: 0
-  loadouts:
-  - AtmosphericTechnicianWintercoat
+#- type: loadoutGroup
+#  id: AtmosphericTechnicianOuterClothing
+#  name: loadout-group-atmospheric-technician-outerclothing
+#  minLimit: 0
+#  loadouts:
+#  - AtmosphericTechnicianWintercoat
 
-- type: loadoutGroup
-  id: AtmosphericTechnicianBackpack
-  name: loadout-group-atmospheric-technician-backpack
-  loadouts:
-  - AtmosphericTechnicianBackpack
-  - AtmosphericTechnicianSatchel
-  - AtmosphericTechnicianDuffel
+#- type: loadoutGroup
+#  id: AtmosphericTechnicianBackpack
+#  name: loadout-group-atmospheric-technician-backpack
+#  loadouts:
+#  - AtmosphericTechnicianBackpack
+#  - AtmosphericTechnicianSatchel
+#  - AtmosphericTechnicianDuffel
 
-- type: loadoutGroup
-  id: AtmosphericTechnicianShoes
-  name: loadout-group-atmospheric-technician-shoes
-  loadouts:
-  - WhiteShoes
-  - EngineeringWinterBoots
+#- type: loadoutGroup
+#  id: AtmosphericTechnicianShoes
+#  name: loadout-group-atmospheric-technician-shoes
+#  loadouts:
+#  - WhiteShoes
+#  - EngineeringWinterBoots
+#Starfall end - atmos tech removal
 
 #- type: loadoutGroup
 #  id: AtmosphericTechnicianJobTrinkets

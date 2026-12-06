@@ -111,6 +111,11 @@
   equipment:
     id: EngineerPDA
 
+- type: loadout #Starfall - add this cause we killed atmos techs
+  id: AtmosphericsTechnicianPDA
+  equipment:
+    id: AtmosPDA
+
 - type: loadout
   id: SeniorEngineerPDA
   effects:

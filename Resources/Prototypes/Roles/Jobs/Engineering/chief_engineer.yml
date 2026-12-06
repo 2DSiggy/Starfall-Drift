@@ -4,12 +4,13 @@
   description: job-description-ce
   playTimeTracker: JobChiefEngineer
   requirements:
-    - !type:RoleTimeRequirement
-      role: JobAtmosphericTechnician
-      time: 2.5h
+    #Starfall - Atmos tech removal
+    #- !type:RoleTimeRequirement
+    #  role: JobAtmosphericTechnician
+    #  time: 2.5h
     - !type:RoleTimeRequirement
       role: JobStationEngineer
-      time: 5h
+      time: 7.5h
     - !type:DepartmentTimeRequirement
       department: Engineering
       time: 10h

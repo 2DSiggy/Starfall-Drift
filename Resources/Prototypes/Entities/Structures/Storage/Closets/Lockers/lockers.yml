@@ -133,7 +133,7 @@
 - type: entity
   id: LockerAtmospherics
   parent: LockerBase
-  name: atmospheric technician's locker
+  name: atmospheric equipment locker #Starfall - Atmos tech removal
   components:
   - type: Appearance
   - type: EntityStorageVisuals
